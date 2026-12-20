@@ -15,8 +15,14 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'codecov/codecov-action@v7.1.1'
         - 'golangci/golangci-lint-action@v9.3.0'
+        - 'raviqqe/muffy@v0.5.12'
         - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
+    'actions/cache@v6.1.0':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        owner_id: 44036562
+        repo_id: 215566462
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -49,6 +55,13 @@ dependencies:
         commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
         owner_id: 35628013
         repo_id: 232539879
+    'raviqqe/muffy@v0.5.12':
+        ref: 'v0.5.12'
+        commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
+        owner_id: 9584358
+        repo_id: 972941557
+        uses:
+            - 'actions/cache@v6.1.0'
     'streetsidesoftware/cspell-action@v10.0.0':
         ref: 'v10.0.0'
         commit: 'sha1-8b9cb07fd664a567beafb195df6be8dd0e0aa510'
