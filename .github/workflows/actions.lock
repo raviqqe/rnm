@@ -7,6 +7,7 @@ workflows:
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
+        - 'raviqqe/goreleaser-action@v1.0.2'
     '.github/workflows/security.yaml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.7'
@@ -55,6 +56,18 @@ dependencies:
         commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
+    'goreleaser/goreleaser-action@e24998b8b67b290c2fa8b7c14fcfa7de2c5c9b8c':
+        ref: 'v7.1.0'
+        commit: 'sha1-e24998b8b67b290c2fa8b7c14fcfa7de2c5c9b8c'
+        owner_id: 24697112
+        repo_id: 209873006
+    'raviqqe/goreleaser-action@v1.0.2':
+        ref: 'v1.0.2'
+        commit: 'sha1-2ec1f4c6dd2c754f5f9c7779e8de095c0cf64e62'
+        owner_id: 9584358
+        repo_id: 918199623
+        uses:
+            - 'goreleaser/goreleaser-action@e24998b8b67b290c2fa8b7c14fcfa7de2c5c9b8c'
     'raviqqe/muffy@v0.5.12':
         ref: 'v0.5.12'
         commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
